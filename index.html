@@ -1,0 +1,969 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- PRIMARY SEO -->
+  <title>Luxury Resort in Gir, Gujarat | Vantara Gir Resort Official Website</title>
+
+  <meta name="description" content="Experience luxury in the heart of Gir, Gujarat at Vantara Gir Resort. Premium forest stays, jungle safari experiences, nature walks, wellness escapes, and direct luxury reservations near Gir National Park.">
+
+  <meta name="keywords" content="Vantara Gir Resort, luxury resort Gir, Gir National Park resort, jungle safari resort Gujarat, Talala luxury hotel, Gir forest resort, wildlife luxury stay India">
+
+  <meta name="author" content="Vantara Gir Resort">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <!-- CANONICAL -->
+  <link rel="canonical" href="https://www.vantaragirresort.com/">
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vantara Gir Resort">
+  <meta property="og:title" content="Luxury Resort in Gir, Gujarat | Vantara Gir Resort">
+  <meta property="og:description" content="Stay amidst the wilderness with premium luxury accommodations, jungle safari experiences, curated hospitality, and forest escapes near Gir National Park.">
+  <meta property="og:url" content="https://www.vantaragirresort.com/">
+  <meta property="og:image" content="https://www.vantaragirresort.com/logo.png">
+  <meta property="og:image:alt" content="Vantara Gir Resort luxury forest resort in Gujarat">
+
+  <!-- TWITTER -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vantara Gir Resort | Luxury in the Wild">
+  <meta name="twitter:description" content="Luxury forest resort near Gir National Park with safari experiences, premium hospitality, and direct bookings.">
+  <meta name="twitter:image" content="https://www.vantaragirresort.com/logo.png">
+
+  <!-- PERFORMANCE -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <!-- HOTEL / RESORT SCHEMA -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Resort",
+    "name":"Vantara Gir Resort",
+    "description":"Luxury resort near Gir National Park offering premium stays, wildlife experiences, safari assistance, and curated hospitality.",
+    "url":"https://www.vantaragirresort.com",
+    "telephone":"+91-8238278667",
+    "email":"info.vantaragirresort@gmail.com",
+    "priceRange":"₹₹₹",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Near Gir National Park Entry",
+      "addressLocality":"Talala",
+      "addressRegion":"Gujarat",
+      "postalCode":"362150",
+      "addressCountry":"IN"
+    },
+    "amenityFeature":[
+      {
+        "@type":"LocationFeatureSpecification",
+        "name":"Luxury Accommodation",
+        "value":true
+      },
+      {
+        "@type":"LocationFeatureSpecification",
+        "name":"Safari Assistance",
+        "value":true
+      },
+      {
+        "@type":"LocationFeatureSpecification",
+        "name":"Nature Walk Experiences",
+        "value":true
+      },
+      {
+        "@type":"LocationFeatureSpecification",
+        "name":"Wellness Experiences",
+        "value":true
+      }
+    ]
+  }
+  </script>
+  <style>
+  
+.experiences-section {
+  padding: 100px 0;
+  background: var(--cream);
+}
+
+.experiences-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 28px;
+  margin-top: 55px;
+}
+
+.experience-card {
+  position: relative;
+  height: 620px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #111;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+  transition: transform 0.4s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-8px);
+}
+
+.experience-card.featured {
+  height: 620px;
+}
+
+.experience-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.exp-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(8, 35, 22, 0.95),
+    rgba(8, 35, 22, 0.45),
+    rgba(8, 35, 22, 0.08)
+  );
+}
+
+.exp-content {
+  position: absolute;
+  left: 32px;
+  right: 32px;
+  bottom: 32px;
+  z-index: 3;
+  color: white;
+}
+
+.exp-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(200,162,39,0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.exp-icon svg {
+  width: 28px;
+  height: 28px;
+  color: white;
+}
+
+.exp-tag {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #d7b84b;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.exp-content h3 {
+  font-size: 2rem;
+  margin: 0 0 14px;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.exp-content p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.92);
+  margin: 0;
+}
+
+.experience-btn-wrap {
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* MOBILE */
+@media (max-width: 1100px) {
+  .experiences-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-card,
+  .experience-card.featured {
+    height: 500px;
+  }
+}
+
+@media (max-width: 768px) {
+  .experiences-section {
+    padding: 70px 0;
+  }
+
+  .experience-card {
+    height: 420px;
+    border-radius: 20px;
+  }
+
+  .exp-content {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+  }
+
+  .exp-icon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .exp-icon svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .exp-content h3 {
+    font-size: 1.5rem;
+  }
+
+  .exp-content p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}.experience-card img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:1;
+}
+
+.exp-overlay{
+  position:absolute;
+  inset:0;
+  z-index:2;
+  background:linear-gradient(
+    to top,
+    rgba(8,35,22,0.90),
+    rgba(8,35,22,0.45),
+    rgba(8,35,22,0.08)
+  );
+}
+
+.exp-content{
+  position:absolute;
+  z-index:3;
+}
+/* EXPERIENCES SECTION FIX */
+.experiences-section {
+  padding: 80px 0 40px;
+  background: linear-gradient(
+    to bottom,
+    #f7f4ed 0%,
+    #f7f4ed 18%,
+    #fcfbf8 100%
+  );
+  margin-bottom: 0;
+}
+
+/* heading spacing */
+.experiences-section .section-header {
+  margin-bottom: 50px;
+}
+
+/* grid spacing */
+.experiences-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 28px;
+  margin-bottom: 30px;
+}
+
+/* card fix */
+.experience-card {
+  position: relative;
+  min-height: 540px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #123226;
+}
+
+/* image fix */
+.experience-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* mobile */
+@media (max-width: 992px) {
+  .experiences-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .experience-card {
+    min-height: 420px;
+  }
+
+  .experiences-section {
+    padding: 60px 0 20px;
+  }
+}/* EXPERIENCES SECTION FIX */
+.experiences-section {
+  padding: 80px 0 40px;
+  background: linear-gradient(
+    to bottom,
+    #f7f4ed 0%,
+    #f7f4ed 18%,
+    #fcfbf8 100%
+  );
+  margin-bottom: 0;
+}
+
+/* heading spacing */
+.experiences-section .section-header {
+  margin-bottom: 50px;
+}
+
+/* grid spacing */
+.experiences-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 28px;
+  margin-bottom: 30px;
+}
+
+/* card fix */
+.experience-card {
+  position: relative;
+  min-height: 540px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #123226;
+}
+
+/* image fix */
+.experience-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* mobile */
+@media (max-width: 992px) {
+  .experiences-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .experience-card {
+    min-height: 420px;
+  }
+
+  .experiences-section {
+    padding: 60px 0 20px;
+  }
+}
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <img src="vantara-logo-white.png" class="logo-img" alt="Vantara Gir Resort">
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html" class="nav-book">Book Now</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav-overlay" id="navOverlay"></div>
+<nav class="nav-mobile" id="mobileNav">
+  <button class="mobile-close" id="mobileClose">&times;</button>
+  <a href="index.html">Home</a><a href="about.html">About Us</a><a href="rooms.html">Rooms &amp; Suites</a>
+  <a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
+  <a href="booking.html" class="nav-book">Book Now</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg" style="background-image: url('vantara-gir-resort-forest-luxury-stay_.png');"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">Gir Forest · Gujarat · India</div>
+
+    <div class="hero-logo-wrap">
+      <img src="logo.png" class="hero-logo-img" alt="Vantara Gir Resort">
+    </div>
+
+    <h1 class="hero-title">VANTARA</h1>
+
+    <p class="hero-subtitle">Gir Resort · Talala, Gujarat</p>
+
+    <div class="hero-divider">
+      <span></span>
+      <em>✦</em>
+      <span></span>
+    </div>
+
+    <p class="hero-tagline">Where the Forest Meets Luxury</p>
+
+    <div class="hero-buttons">
+      <a href="booking.html" class="btn btn-primary">Book Your Stay</a>
+      <a href="explore.html" class="btn btn-outline">Explore Resort</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="arrow"></div>
+  </div>
+</section>
+<!-- ABOUT PREVIEW -->
+<section style="padding: 100px 0; background: var(--cream);">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-images reveal-left">
+        <div class="about-img-main"><img src="vantara-gir-resort-lion-garden-luxury-view.png" alt="Vantara Gir Resort"></div>
+        <div class="about-img-secondary"><img src="vantara-luxury-resort-gujarat-building-exterior.png" alt="Resort Nature View"></div>
+        <div class="about-badge"><span class="num">5+</span><span class="lbl">Years of Excellence</span></div>
+      </div>
+      <div class="about-content reveal-right">
+        <div class="section-header">
+          <span class="section-tag">Our Story</span>
+          <div class="section-divider"><span>✦</span></div>
+          <h2>A Sanctuary in the Heart of Gir</h2>
+        </div>
+        <div class="about-text">
+          <p>Vantara Gir Resort is a haven of luxury nestled at the edge of Gir National Park — India's last refuge of the Asiatic Lion. Built with reverence for nature and a passion for premium hospitality, we offer an experience that transcends the ordinary.</p>
+          <p>Our philosophy is simple: immerse our guests in the untamed beauty of one of India's most breathtaking ecosystems, while surrounding them with every modern comfort and warm Gujarati hospitality.</p>
+        </div>
+        <div class="about-features">
+          <div class="about-feature">Luxury Forest Villas</div>
+          <div class="about-feature">Guided Jungle Safaris</div>
+          <div class="about-feature">Award-Winning Cuisine</div>
+          <div class="about-feature">Spa &amp; Wellness</div>
+          <div class="about-feature">Private Nature Walks</div>
+          <div class="about-feature">Cultural Experiences</div>
+        </div>
+        <a href="our-story.html" class="btn btn-green">Learn Our Story</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal"><div class="stat-number">5+</div><div class="stat-label">Years of Excellence</div></div>
+      <div class="stat-item reveal"><div class="stat-number">50+</div><div class="stat-label">Luxury Rooms &amp; Suites</div></div>
+      <div class="stat-item reveal"><div class="stat-number">300+</div><div class="stat-label">Bird &amp; Wildlife Species</div></div>
+      <div class="stat-item reveal"><div class="stat-number">5000+</div><div class="stat-label">Happy Guests</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ROOMS PREVIEW -->
+<section class="premium-rooms-section">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <span class="section-tag">Accommodations</span>
+      <div class="section-divider"><span>✦</span></div>
+      <h2>Rooms & Suites</h2>
+      <p>
+        Experience luxury stays at Vantara Gir Resort with nature-inspired comfort and premium hospitality.
+      </p>
+    </div>
+
+    <div class="rooms-grid">
+
+      <!-- ROOM 1 -->
+      <div class="room-card reveal">
+        <div class="room-slider">
+          <div class="room-slides">
+            <img src="vantara-gir-resort-premium-room-interior-gujarat.png" class="active" alt="">
+            <img src="vantara-luxury-resort-gujarat-building-exterior.png" alt="">
+            <img src="vantara-gir-resort-forest-luxury-stay_.png" alt="">
+          </div>
+          <span class="room-badge">Premium</span>
+        </div>
+
+        <div class="room-info">
+          <div class="room-script-brand">Vantara</div>
+          <h3>Premium Nature View</h3>
+
+          <p>
+            Elegant premium accommodation with scenic nature views, modern comfort, and relaxing resort ambiance.
+          </p>
+
+          <div class="room-amenities">
+            <span class="amenity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 10h18"/>
+              </svg>
+              Double Occupancy
+            </span>
+
+            <span class="amenity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="5"/>
+              </svg>
+              Nature View
+            </span>
+
+            <span class="amenity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="5" y="5" width="14" height="10"/>
+              </svg>
+              Smart TV
+            </span>
+
+            <span class="amenity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M7 8h10"/>
+              </svg>
+              Mini Bar
+            </span>
+          </div>
+
+          <div class="room-footer">
+            <div>
+              <div class="price-label">From</div>
+              <div class="price-value">₹6500 <span>/night</span></div>
+            </div>
+            <a href="rooms.html" class="btn btn-green">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ROOM 2 -->
+      <div class="room-card reveal">
+        <div class="room-slider">
+          <div class="room-slides">
+            <img src="vantara-gir-resort-luxury-balcony-room-interior-gujarat.png" class="active" alt="">
+            <img src="vantara-gir-resort-private-villa-cottage-gujarat.png" alt="">
+            <img src="vantara-gir-resort-luxury-swimming-pool-gujarat.png" alt="">
+          </div>
+          <span class="room-badge">Luxury</span>
+        </div>
+
+        <div class="room-info">
+          <div class="room-script-brand">Vantara</div>
+          <h3>Villa Suite Cottage with Balcony</h3>
+
+          <p>
+            Spacious luxury villa suite featuring private comfort, balcony access, and premium guest amenities.
+          </p>
+
+          <div class="room-amenities">
+            <span class="amenity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 12h16"/>
+              </svg>
+              Private Balcony
+            </span>
+
+            <span class="amenity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M8 21h8"/>
+              </svg>
+              Butler Service
+            </span>
+
+            <span class="amenity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 4v6"/>
+              </svg>
+              Rain Shower
+            </span>
+
+            <span class="amenity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M7 8h10"/>
+              </svg>
+              Coffee Machine
+            </span>
+          </div>
+
+          <div class="room-footer">
+            <div>
+              <div class="price-label">From</div>
+              <div class="price-value">₹7500 <span>/night</span></div>
+            </div>
+            <a href="rooms.html" class="btn btn-green">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ROOM 3 -->
+      <div class="room-card reveal">
+        <div class="room-slider">
+          <div class="room-slides">
+            <img src="vantara-gir-resort-forest-luxury-stay_.png" class="active" alt="">
+            <img src="vantara-luxury-resort-gujarat-building-exterior.png" alt="">
+            <img src="WhatsApp Image 2026-05-04 at 2.33.10 PM (2).jpeg" alt="">
+          </div>
+          <span class="room-badge">Comfort</span>
+        </div>
+
+        <div class="room-info">
+          <div class="room-script-brand">Vantara</div>
+          <h3>Family Sharing Room</h3>
+
+          <p>
+            Ideal for families and groups with comfortable shared accommodation and premium resort access.
+          </p>
+
+          <div class="room-amenities">
+            <span class="amenity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 10h18"/>
+              </svg>
+              4 Sharing
+            </span>
+
+            <span class="amenity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="5" y="5" width="14" height="10"/>
+              </svg>
+              Free WiFi
+            </span>
+
+            <span class="amenity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 3v18"/>
+              </svg>
+              Air Conditioning
+            </span>
+
+            <span class="amenity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 18h16"/>
+              </svg>
+              Room Service
+            </span>
+          </div>
+
+          <div class="room-footer">
+            <div>
+              <div class="price-label">From</div>
+              <div class="price-value">₹2,000 <span>/night</span></div>
+            </div>
+            <a href="rooms.html" class="btn btn-green">View Details</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="rooms-bottom-btn">
+      <a href="rooms.html" class="btn btn-primary">View All Rooms</a>
+    </div>
+
+  </div>
+</section><!-- EXPERIENCES PREVIEW -->
+<section class="experiences-section">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <span class="section-tag">Activities</span>
+      <div class="section-divider"><span>✦</span></div>
+      <h2>Luxury Experiences at Vantara Gir Resort</h2>
+      <p>
+        Discover unforgettable wildlife adventures, guided nature experiences,
+        cultural journeys, and curated outdoor activities near Gir National Park.
+      </p>
+    </div>
+
+    <div class="experiences-grid">
+
+      <!-- CARD 1 -->
+      <div class="experience-card featured reveal">
+        <img src="vantara-gir-resort-forest-luxury-stay_.png" alt="Luxury Jungle Safari in Gir National Park">
+
+        <div class="exp-overlay"></div>
+
+        <div class="exp-content">
+
+          <div class="exp-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M4 18c2-5 6-8 10-8s6 2 6 5-2 5-5 5H8"/>
+            </svg>
+          </div>
+
+          <span class="exp-tag">Most Popular</span>
+
+          <h3>Jungle Safari</h3>
+
+          <p>
+            Explore Gir National Park in premium safari vehicles with expert guides.
+            Spot Asiatic lions, leopards, deer, and rare wildlife in their natural habitat.
+          </p>
+
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="experience-card reveal">
+        <img src="vantara-gir-resort-lion-garden-luxury-view.png" alt="Guided Nature Walk at Gir Resort">
+
+        <div class="exp-overlay"></div>
+
+        <div class="exp-content">
+
+          <div class="exp-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M5 21c6-1 14-7 14-14"/>
+              <path d="M9 17c2-3 4-5 6-8"/>
+            </svg>
+          </div>
+
+          <span class="exp-tag">Guided</span>
+
+          <h3>Nature Walk Experiences</h3>
+
+          <p>
+            Walk scenic forest trails with expert naturalists and discover medicinal plants,
+            wildlife tracks, and Gir’s biodiversity.
+          </p>
+
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="experience-card reveal">
+        <img src="vantara-luxury-resort-gujarat-building-exterior.png" alt="Cultural Village Tour in Gujarat">
+
+        <div class="exp-overlay"></div>
+
+        <div class="exp-content">
+
+          <div class="exp-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 4L4 19h16L12 4z"/>
+              <path d="M12 10v4"/>
+            </svg>
+          </div>
+
+          <span class="exp-tag">Cultural</span>
+
+          <h3>Cultural Village Tour</h3>
+
+          <p>
+            Experience authentic Gujarati traditions, local craftsmanship,
+            and the unique lifestyle surrounding Gir.
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="experience-btn-wrap">
+      <a href="experiences.html" class="btn btn-green">All Experiences</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY PREVIEW -->
+<section style="padding: 100px 0; background: var(--green-dark);">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Visual Journey</span>
+      <div class="section-divider"><span>✦</span></div>
+      <h2 style="color:var(--white);">A Glimpse of Paradise</h2>
+      <p style="color:rgba(255,255,255,0.65);">Let the beauty of Vantara speak for itself.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal"><img src="vantara-gir-resort-forest-luxury-stay_.png" alt="Resort View"><div class="gallery-overlay"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+      <div class="gallery-item reveal"><img src="vantara-luxury-resort-gujarat-building-exterior.png" alt="Wildlife"><div class="gallery-overlay"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+      <div class="gallery-item reveal"><img src="vantara-gir-resort-kids-play-area-gujarat.png" alt="Gir Forest"><div class="gallery-overlay"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+      <div class="gallery-item reveal"><img src="vantara-gir-resort-luxury-balcony-room-interior-gujarat.png" alt="Nature"><div class="gallery-overlay"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+      <div class="gallery-item reveal"><img src="vantara-gir-resort-luxury-swimming-pool-gujarat.png" alt="Luxury Room"><div class="gallery-overlay"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+      <div class="gallery-item reveal"><img src="vantara-gir-resort-lion-garden-luxury-view.png" alt="Safari"><div class="gallery-overlay"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+      <div class="gallery-item reveal"><img src="vantara-gir-resort-private-villa-cottage-gujarat.png" alt="Resort Pool"><div class="gallery-overlay"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+      <div class="gallery-item reveal"><img src="vantara-gir-resort-premium-room-interior-gujarat.png" alt="Dining"><div class="gallery-overlay"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div></div>
+    </div>
+    <div style="text-align:center; margin-top:40px;"><a href="gallery.html" class="btn btn-primary">View Full Gallery</a></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section style="padding: 100px 0; background: var(--cream);">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Guest Stories</span>
+      <div class="section-divider"><span>✦</span></div>
+      <h2>What Our Guests Say</h2>
+    </div>
+    <div class="testimonials-wrap">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="t-text">"Staying at Vantara was an experience beyond words. Waking up to the sounds of the jungle, spotting a lion on our very first safari, and returning to a stunning villa — it was pure magic. The staff went above and beyond at every turn."</p>
+            <div class="testimonial-author"><div class="author-name">Priya &amp; Raj Mehta</div><div class="author-loc">Mumbai, Maharashtra</div></div>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="t-text">"We've stayed at wildlife resorts across Africa and Asia, and Vantara stands firmly among the best. The jungle villa, the personalized safari, the food — everything was extraordinary. We will absolutely return."</p>
+            <div class="testimonial-author"><div class="author-name">James &amp; Sarah Williams</div><div class="author-loc">London, United Kingdom</div></div>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="t-text">"A truly transformative experience. The Luxury Safari Tent felt like sleeping under the stars in the most sophisticated way possible. The evening cultural program by the bonfire was the highlight of our trip."</p>
+            <div class="testimonial-author"><div class="author-name">Ananya Sharma</div><div class="author-loc">New Delhi, India</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="t-nav">
+        <button class="t-btn" id="tPrev"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <div class="t-dots"><button class="t-dot active"></button><button class="t-dot"></button><button class="t-dot"></button></div>
+        <button class="t-btn" id="tNext"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><polyline points="9 18 15 12 9 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING CTA STRIP -->
+<section class="booking-strip">
+  <div class="container">
+    <div class="booking-strip-inner">
+      <div>
+        <h2>Ready for Luxury in the Wild?</h2>
+        <p>Book directly for the best rates and exclusive resort benefits.</p>
+      </div>
+      <a href="booking.html" class="btn btn-outline">Reserve Your Stay →</a>
+    </div>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:0">
+          <img src="logo.png" class="logo-img" alt="Vantara Gir Resort">
+        </a>
+        <p>Nestled at the edge of Gir National Park, Vantara offers an extraordinary blend of luxury hospitality and raw wilderness — Gujarat's finest nature retreat.</p>
+        <div class="social-links">
+          <a href="https://www.facebook.com/share/1ECQRjFaX6/?mibextid=wwXIfr" class="social-link" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="https://www.instagram.com/vantara_gir_resort/" class="social-link" title="Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://www.instagram.com/vantara_gir_resort/" class="social-link" title="YouTube"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg></a>
+          <a href="https://www.instagram.com/vantara_gir_resort/" class="social-link" title="Twitter/X"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li>
+          <li><a href="rooms.html">Rooms &amp; Suites</a></li><li><a href="experiences.html">Experiences</a></li>
+          <li><a href="gallery.html">Gallery</a></li><li><a href="booking.html">Book Now</a></li><li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Experiences</h4>
+        <ul>
+          <li><a href="experiences.html">Jungle Safari</a></li><li><a href="experiences.html">Nature Walks</a></li>
+          <li><a href="experiences.html">Cultural Tours</a></li><li><a href="experiences.html">Bird Watching</a></li>
+          <li><a href="experiences.html">Stargazing</a></li><li><a href="experiences.html">Spa &amp; Wellness</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+  <h4>Contact Us</h4>
+
+  <div class="footer-contact-line">
+
+    <span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/>
+        <circle cx="12" cy="10" r="3"/>
+      </svg>
+      Talala, Gir, Gujarat – 362150
+    </span>
+
+    <a href="mailto:info.vantaragirresort@gmail.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M4 6h16v12H4z"/>
+        <path d="M4 8l8 6 8-6"/>
+      </svg>
+      info.vantaragirresort@gmail.com
+    </a>
+
+    <a href="tel:+918238278667">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.9.32 1.78.59 2.63a2 2 0 0 1-.45 2.11L8.1 9.91a16 16 0 0 0 6 6l1.45-1.1a2 2 0 0 1 2.11-.45c.85.27 1.73.47 2.63.59A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      +91 82382 78667
+    </a>
+
+    <a href="https://wa.me/918238278667">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M21 11.5A8.5 8.5 0 0 1 8.2 19l-4.2 1 1.1-4A8.5 8.5 0 1 1 21 11.5z"/>
+        <path d="M9.5 9.5c.3-.7.8-.7 1-.7h.3c.1 0 .3 0 .4.3.2.4.7 1.4.8 1.5.1.1.1.3 0 .4-.1.1-.2.3-.4.4-.1.1-.3.3-.1.6.2.3.9 1.4 2.2 1.9.9.4 1 .3 1.2.2.2-.1.7-.8.9-1 .2-.2.3-.2.5-.1.2.1 1.4.7 1.6.8.2.1.3.2.3.3 0 .1-.1.7-.4 1-.3.3-.8.8-1.9.8s-2.2-.4-3.5-1.6c-1.5-1.3-2.4-2.9-2.7-3.4-.3-.6-.1-.9.1-1.2z"/>
+      </svg>
+      WhatsApp Us
+    </a>
+
+  </div>
+</div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Vantara Gir Resort. All Rights Reserved.</p>
+      <p>Crafted with ♥ — Luxury in the Wild</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="tel:+918238278667" class="call-btn" target="_blank" rel="noopener" title="Call Us"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+<a href="https://wa.me/918238278667" class="whatsapp-btn" target="_blank" rel="noopener" title="Chat on WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<button id="back-to-top" title="Back to top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+  <button class="lb-close" id="lbClose">&times;</button>
+  <button class="lb-nav lb-prev" id="lbPrev">&#8249;</button>
+  <img id="lbImg" src="" alt="Gallery Image">
+  <button class="lb-nav lb-next" id="lbNext">&#8250;</button>
+  <div class="lb-counter" id="lbCounter"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
